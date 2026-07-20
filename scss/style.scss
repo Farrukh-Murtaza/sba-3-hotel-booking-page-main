@@ -225,8 +225,6 @@ a {
     padding: 22px;
 
     .brand {
-        padding-bottom: 18px;
-        margin-bottom: 18px;
         border-bottom: 1px solid var(--line);
     }
 
@@ -315,6 +313,7 @@ h1 {
     position: relative;
     height: 460px;
     margin: 46px 0 6px;
+    max-width: 820px;
 
     .receipt,
     .ticket {
@@ -687,6 +686,7 @@ h1 {
 
     .actions .btn-rust-outline,
     .actions .btn-dark-pill {
+        width: 100%;
         flex: 1;
         text-align: center;
         padding: 13px 10px;
@@ -702,34 +702,41 @@ h1 {
         flex-direction: column;
         margin: 22px 0 4px;
 
+        .receipt,
+        .ticket {
+            width: 100%;
+        }
+
+        .ticket {
+            position: static;
+            order: 1;
+            border-radius: 22px;
+            margin-bottom: 14px;
+            padding: 24px 22px 28px;
+            margin-top: 30px;
+        }
+
+
+        .receipt {
+            position: static;
+            order: 2;
+            border-radius: 0 0 22px 22px;
+            padding: 22px 22px 24px;
+            border-radius: 20px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        &:hover .receipt,
+        &k:hover .ticket {
+            transform: none;
+        }
     }
 
-    .receipt,
-    .ticket {
-        width: 100%;
-    }
 
-    .ticket {
-        position: static;
-        order: 1;
-        transform: none !important;
-        border-radius: 22px;
-        margin-bottom: 4px;
-        padding: 24px 22px 28px;
-    }
 
-    .receipt {
-        position: static;
-        order: 2;
-        transform: none !important;
-        border-radius: 0 0 22px 22px;
-        padding: 22px 22px 24px;
-    }
 
-    .card-stack:hover .receipt,
-    .card-stack:hover .ticket {
-        transform: none;
-    }
+
 
     .ticket .host-name {
         font-size: 30px;

@@ -192,8 +192,6 @@ a {
   padding: 22px;
 }
 #mobileSidebar .brand {
-  padding-bottom: 18px;
-  margin-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
 #mobileSidebar .offcanvas-close {
@@ -263,6 +261,7 @@ h1 .welcome em {
   position: relative;
   height: 460px;
   margin: 46px 0 6px;
+  max-width: 820px;
 }
 .card-stack .receipt,
 .card-stack .ticket {
@@ -582,6 +581,7 @@ h1 .welcome em {
   }
   .actions .btn-rust-outline,
   .actions .btn-dark-pill {
+    width: 100%;
     flex: 1;
     text-align: center;
     padding: 13px 10px;
@@ -596,27 +596,28 @@ h1 .welcome em {
     flex-direction: column;
     margin: 22px 0 4px;
   }
-  .receipt,
-  .ticket {
+  .card-stack .receipt,
+  .card-stack .ticket {
     width: 100%;
   }
-  .ticket {
+  .card-stack .ticket {
     position: static;
     order: 1;
-    transform: none !important;
     border-radius: 22px;
-    margin-bottom: 4px;
+    margin-bottom: 14px;
     padding: 24px 22px 28px;
+    margin-top: 30px;
   }
-  .receipt {
+  .card-stack .receipt {
     position: static;
     order: 2;
-    transform: none !important;
     border-radius: 0 0 22px 22px;
     padding: 22px 22px 24px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
   }
-  .card-stack:hover .receipt,
-  .card-stack:hover .ticket {
+  .card-stack:hover .receipt, .card-stackk:hover .ticket {
     transform: none;
   }
   .ticket .host-name {
