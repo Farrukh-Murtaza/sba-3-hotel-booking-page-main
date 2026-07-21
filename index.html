@@ -29,35 +29,35 @@
 
       <ul class="side-nav">
         <li>
-          <a href="#" class="nav-link active">
+          <a href="#" class="nav-link d-flex align-items-center active">
 
             <img src="./assets/images/icon-bed.svg" />
             Your stay
-            <span class="badge-count">1</span>
+            <span class="badge-count d-flex justify-content-center align-items-center">1</span>
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-house.svg" />
 
             The house
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-pin.svg" />
 
             Around town
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-breakfast-outline.svg" />
             Breakfast
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-mail.svg" />
             Messages
           </a>
@@ -90,33 +90,33 @@
 
       <ul class="side-nav">
         <li>
-          <a href="#" class="nav-link active">
+          <a href="#" class="nav-link d-flex align-items-center active">
 
             <img src="./assets/images/icon-bed.svg" />
             Your stay
-            <span class="badge-count">1</span>
+            <span class="badge-count d-flex justify-content-center align-items-center">1</span>
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-house.svg" />
             The house
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-pin.svg" />
             Around town
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-breakfast-outline.svg" />
             Breakfast
           </a>
         </li>
         <li>
-          <a href="#" class="nav-link">
+          <a href="#" class="nav-link d-flex align-items-center">
             <img src="./assets/images/icon-mail.svg" />
             Messages
           </a>
@@ -139,13 +139,16 @@
     <div class="flex-grow-1">
 
       <!-- Mobile topbar (below lg) -->
-      <div class="mobile-topbar d-flex d-lg-none">
+      <div class="mobile-topbar  align-items-center justify-content-between d-lg-none">
         <div class="brand d-flex align-items-center gap-2">
           <img class="sun" src="./assets/images/illustration-sun.svg" />
-          <div><span class="name-1">Maison</span><span class="name-2">Soleil</span></div>
+          <div>
+            <span class="name-1">Maison</span>
+            <span class="name-2">Soleil</span>
+          </div>
         </div>
-        <button class="menu-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar"
-          aria-label="Open menu">
+        <button class="menu-btn d-flex justify-content-center align-items-center type=" button"
+          data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar" aria-label="Open menu">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round">
             <path d="M4 7h16M4 12h16M4 17h16" />
@@ -193,7 +196,7 @@
               </div>
             </div>
 
-            <div class="line-items d-flex flex-column">
+            <div class="d-flex flex-column">
               <div class="line-item d-flex justify-content-between">
                 <span>Room · La Garrigue × 4 nights</span>
                 <span class="amt">€ 620.00</span>
@@ -215,15 +218,14 @@
 
             <div class="d-flex justify-content-between align-items-end ">
               <span class="paid">Paid · Wise · GBP</span>
-              <img src="./assets/images/icon-barcode.svg" alt="">
-              <!-- <div class="barcode" id="barcode"></div> -->
+              <img src="./assets/images/icon-barcode.svg" alt="barcode image">
             </div>
           </div>
 
           <div class="ticket">
             <div class="ticket-label">
               <span>Welcome card</span>
-              <img src="./assets/images/icon-sun.svg" alt="">
+              <img src="./assets/images/icon-sun.svg" arial-hidden="true">
             </div>
             <p class="host-note">A note from your host,</p>
             <p class="host-name">Margaux.</p>
@@ -248,9 +250,9 @@
         <div class="row g-3">
           <div class="col-md-4">
             <div class="info-card arrival">
-              <div class="info-head">
-                <div class="info-tag">
-                  <div class="icon-badge">
+              <div class="info-head d-flex justify-content-between align-items-center">
+                <div class="info-tag d-flex align-items-center">
+                  <div class="icon-badge d-flex justify-content-center align-items-center">
                     <img src="./assets/images/icon-key.svg" alt="">
 
                   </div>
@@ -267,9 +269,9 @@
 
           <div class="col-md-4">
             <div class="info-card wifi">
-              <div class="info-head">
-                <div class="info-tag">
-                  <div class="icon-badge">
+              <div class="info-head d-flex justify-content-between align-items-center">
+                <div class="info-tag d-flex align-items-center">
+                  <div class="icon-badge d-flex justify-content-center align-items-center">
                     <img src="./assets/images/icon-wifi.svg" alt="">
                   </div>
                   <span class="tag-text">Wifi</span>
@@ -278,17 +280,24 @@
               </div>
               <h3>Le Soleil · Guest</h3>
               <div class="meta">Password below</div>
-              <div class="kv"><span class="k">Network</span><span class="v">Le Soleil · Guest</span></div>
-              <div class="kv"><span class="k">Password</span><span class="v">soleil-2026 <button class="copy-pill"
-                    onclick="copyPass(this)">Copy</button></span></div>
+              <div class="features d-flex justify-content-between align-items-center">
+                <span class="features-label">Network</span>
+                <span class="features-value">Le Soleil · Guest</span>
+              </div>
+              <div class="features d-flex justify-content-between align-items-center">
+                <span class="features-label">Password</span>
+                <span class="features-value">soleil-2026
+                  <button class="copy-pill">Copy</button>
+                </span>
+              </div>
             </div>
           </div>
 
           <div class="col-md-4">
             <div class="info-card breakfast">
-              <div class="info-head">
-                <div class="info-tag">
-                  <div class="icon-badge">
+              <div class="info-head d-flex justify-content-between align-items-center">
+                <div class="info-tag d-flex align-items-center">
+                  <div class="icon-badge d-flex justify-content-center align-items-center">
                     <img src="./assets/images/icon-breakfast.svg" alt="">
                   </div>
                   <span class="tag-text">Breakfast</span>

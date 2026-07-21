@@ -1,25 +1,10 @@
-:root {
-    --cream: #f7f0e6;
-    --cream-2: #f2e9db;
-    --ink: #2b2420;
-    --ink-soft: #6b6259;
-    --rust: #b4552f;
-    --rust-deep: #8a3f22;
-    --rust-light: #e07a45;
-    --blue: #5b63d3;
-    --pink: #c04870;
-    --line: #e4d9c8;
-    --card: #fffdfa;
-}
+@use 'variables';
+
 
 body {
-    background: var(--cream);
-    color: var(--ink);
+    background: variables.$cream;
+    color: variables.$ink;
     font-family: 'Inter', sans-serif;
-}
-
-a {
-    text-decoration: none;
 }
 
 /* ---------- Shared nav content (used in both desktop sidebar & mobile offcanvas) ---------- */
@@ -28,7 +13,7 @@ a {
 .sun {
     width: 21px;
     height: 21px;
-    color: var(--rust);
+    color: variables.$rust;
     flex-shrink: 0;
 }
 
@@ -47,12 +32,12 @@ a {
 
         font-style: italic;
         font-weight: 500;
-        color: var(--rust);
+        color: variables.$rust;
     }
 
     &-2 {
         font-weight: 600;
-        color: var(--ink);
+        color: variables.$ink;
     }
 
 }
@@ -69,12 +54,10 @@ a {
     }
 
     .nav-link {
-        display: flex;
-        align-items: center;
         gap: 12px;
         padding: 10px 12px;
         border-radius: 10px;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
         font-size: 14.5px;
         font-weight: 500;
 
@@ -85,34 +68,31 @@ a {
         }
 
         &:hover {
-            background: var(--cream-2);
-            color: var(--ink);
+            background: variables.$cream-2;
+            color: variables.$ink;
         }
 
         &.active {
-            background: var(--card);
-            color: var(--ink);
+            background: variables.$card;
+            color: variables.$ink;
             box-shadow: 0 6px 14px -8px rgba(43, 36, 32, .25);
-            border: 1px solid var(--line);
+            border: 1px solid variables.$line;
+        }
+
+        .badge-count {
+            margin-left: auto;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: variables.$rust;
+            color: variables.$white;
+            font-size: 10.5px;
         }
     }
+
+
 }
 
-
-
-
-.side-nav .nav-link .badge-count {
-    margin-left: auto;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: var(--rust);
-    color: #fff;
-    font-size: 10.5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 
 .weather-card {
     background: linear-gradient(150deg, #f5d789 0%, #eab857 100%);
@@ -130,7 +110,6 @@ a {
         width: 90px;
         height: 90px;
         border-radius: 50%;
-        // background: rgba(255, 255, 255, .35);
         background-image: url(../assets/images/icon-weather.svg);
     }
 
@@ -161,11 +140,11 @@ a {
 
 .sidebar-footer {
     padding-top: 16px;
-    border-top: 1px dashed var(--line);
+    border-top: 1px dashed variables.$line;
     font-size: 10.5px;
     line-height: 1.6;
     letter-spacing: .04em;
-    color: var(--ink-soft);
+    color: variables.$ink-soft;
     text-transform: uppercase;
 }
 
@@ -173,8 +152,8 @@ a {
 #sidebarDesktop {
     width: 260px;
     min-height: 100vh;
-    background: var(--cream);
-    border-right: 1px solid var(--line);
+    background: variables.$cream;
+    border-right: 1px solid variables.$line;
     padding: 28px 22px;
     position: sticky;
     top: 0;
@@ -182,7 +161,7 @@ a {
     .brand {
         padding-bottom: 20px;
         margin-bottom: 20px;
-        border-bottom: 1px solid var(--line);
+        border-bottom: 1px solid variables.$line;
     }
 
     .brand .sun {
@@ -200,38 +179,32 @@ a {
 
 /* ---------- Mobile topbar + offcanvas ---------- */
 .mobile-topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     padding: 16px 20px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid variables.$line;
 }
 
 .menu-btn {
     width: 38px;
     height: 38px;
     border-radius: 10px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--ink);
+    background: variables.$card;
+    border: 1px solid variables.$line;
+    color: variables.$ink;
 }
 
 #mobileSidebar {
     width: 270px;
-    background: var(--cream);
+    background: variables.$cream;
     padding: 22px;
 
     .brand {
-        border-bottom: 1px solid var(--line);
+        border-bottom: 1px solid variables.$line;
     }
 
     .offcanvas-close {
         border: none;
         background: none;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
         font-size: 22px;
         line-height: 1;
     }
@@ -247,7 +220,7 @@ main {
 .eyebrow {
     font-size: 11px;
     letter-spacing: .14em;
-    color: var(--ink-soft);
+    color: variables.$ink-soft;
     text-transform: uppercase;
     margin-bottom: 8px;
 }
@@ -263,7 +236,7 @@ h1 {
 
         em {
             font-style: italic;
-            color: var(--rust);
+            color: variables.$rust;
             font-weight: 500;
         }
     }
@@ -274,8 +247,8 @@ h1 {
 .btn {
 
     &-rust-outline {
-        border: 1.5px solid var(--ink);
-        color: var(--ink);
+        border: 1.5px solid variables.$ink;
+        color: variables.$ink;
         background: transparent;
         border-radius: 30px;
         padding: 10px 22px;
@@ -283,14 +256,14 @@ h1 {
         font-weight: 600;
 
         &:hover {
-            background: var(--card);
-            color: var(--ink);
+            background: variables.$card;
+            color: variables.$ink;
         }
     }
 
     &-dark-pill {
-        background: var(--ink);
-        color: var(--cream);
+        background: variables.$ink;
+        color: variables.$cream;
         border: none;
         border-radius: 30px;
         padding: 10px 22px;
@@ -299,7 +272,7 @@ h1 {
 
         &:hover {
             background: #17130f;
-            color: var(--cream);
+            color: variables.$cream;
         }
     }
 
@@ -324,7 +297,7 @@ h1 {
         position: absolute;
         left: 0;
         top: 25px;
-        background: var(--card);
+        background: variables.$card;
         border-radius: 20px;
         padding: 26px 26px 28px;
         box-shadow: 0 25px 45px -30px rgba(43, 36, 32, .5);
@@ -337,7 +310,7 @@ h1 {
         position: absolute;
         right: 30px;
         top: 110px;
-        background: linear-gradient(155deg, var(--rust-light) 0%, var(--rust) 45%, var(--rust-deep) 100%);
+        background: linear-gradient(155deg, variables.$rust-light 0%, variables.$rust 45%, variables.$rust-deep 100%);
         border-radius: 20px;
         padding: 26px 26px 30px;
         color: #fbe9db;
@@ -360,14 +333,14 @@ h1 {
     font-size: 10.5px;
     letter-spacing: .14em;
     text-transform: uppercase;
-    color: var(--ink-soft);
+    color: variables.$ink-soft;
 
     svg {
         width: 9px;
         height: 9px;
         vertical-align: middle;
         margin: 0 6px 2px;
-        color: var(--rust);
+        color: variables.$rust;
     }
 
 }
@@ -375,7 +348,7 @@ h1 {
 .num {
     text-align: right;
     font-size: 11px;
-    color: var(--ink-soft);
+    color: variables.$ink-soft;
     line-height: 1.4;
 }
 
@@ -386,20 +359,20 @@ h1 {
         font-size: 21px;
         margin: 0 0 18px;
         padding: 10px 0px;
-        border-bottom: 1px dashed var(--line);
+        border-bottom: 1px dashed variables.$line;
         ;
     }
 }
 
 .dates {
-    border-bottom: 1.5px dashed var(--line);
+    border-bottom: 1.5px dashed variables.$line;
 
 
     .lbl {
         font-size: 10px;
         letter-spacing: .1em;
         text-transform: uppercase;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
         margin-bottom: 6px;
     }
 
@@ -413,15 +386,13 @@ h1 {
 
     .sub {
         font-size: 12.5px;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
     }
 
 }
 
 
 .line-item {
-    display: flex;
-    justify-content: space-between;
     font-size: 13.5px;
     padding: 6px 0;
 
@@ -431,10 +402,8 @@ h1 {
     }
 
     .amt {
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
     }
-
-
 }
 
 
@@ -442,13 +411,13 @@ h1 {
 
 .total-row {
 
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid variables.$ink;
 
     .lbl {
         font-size: 14px;
         letter-spacing: .1em;
         text-transform: uppercase;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
     }
 
     .amt {
@@ -463,21 +432,7 @@ h1 {
     font-size: 12px;
     letter-spacing: .1em;
     text-transform: uppercase;
-    color: var(--ink-soft);
-}
-
-.barcode {
-    display: flex;
-    align-items: flex-end;
-    gap: 2px;
-    height: 30px;
-
-    span {
-        width: 2px;
-        background: var(--ink);
-        display: inline-block;
-    }
-
+    color: variables.$ink-soft;
 }
 
 .ticket {
@@ -486,9 +441,6 @@ h1 {
         letter-spacing: .14em;
         text-transform: uppercase;
         color: rgba(255, 255, 255, .75);
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
         margin-bottom: 26px;
     }
 
@@ -536,7 +488,7 @@ h1 {
 /* Info cards */
 .info {
     &-card {
-        background: var(--card);
+        background: variables.$card;
         border-radius: 18px;
         padding: 24px;
         height: 100%;
@@ -545,15 +497,10 @@ h1 {
     }
 
     &-head {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
         margin-bottom: 18px;
     }
 
     &-tag {
-        display: flex;
-        align-items: center;
         gap: 10px;
     }
 }
@@ -562,9 +509,6 @@ h1 {
     width: 34px;
     height: 34px;
     border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     color: #fff;
     flex-shrink: 0;
 
@@ -585,7 +529,7 @@ h1 {
     &-num {
         font-family: 'Fraunces', serif;
         font-size: 22px;
-        color: var(--ink-soft);
+        color: variables.$ink-soft;
         opacity: .55;
     }
 
@@ -599,7 +543,7 @@ h1 {
 
         .meta {
             font-size: 12.5px;
-            color: var(--ink-soft);
+            color: variables.$ink-soft;
             margin-bottom: 10px;
         }
 
@@ -612,34 +556,33 @@ h1 {
     }
 }
 
-.kv {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: var(--cream-2);
+.features {
+    background: variables.$cream-2;
     border-radius: 10px;
     padding: 11px 14px;
     margin-top: 10px;
     font-size: 13px;
+
+    &-label {
+        font-size: 10px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: variables.$ink-soft;
+
+    }
+
+    &-value {
+        font-weight: 600;
+    }
 }
 
-.kv .k {
-    font-size: 10px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--ink-soft);
-}
-
-.kv .v {
-    font-weight: 600;
-}
 
 .copy-pill {
     font-size: 9.5px;
     letter-spacing: .06em;
     text-transform: uppercase;
     background: #ded3c1;
-    color: var(--ink);
+    color: variables.$ink;
     border-radius: 20px;
     padding: 3px 8px;
     margin-left: 8px;
@@ -648,29 +591,29 @@ h1 {
 }
 
 .arrival .icon-badge {
-    background: var(--rust);
+    background: variables.$rust;
 }
 
 .arrival .info-num {
-    color: var(--rust);
+    color: variables.$rust;
     opacity: .8;
 }
 
 .wifi .icon-badge {
-    background: var(--blue);
+    background: variables.$blue;
 }
 
 .wifi .info-num {
-    color: var(--blue);
+    color: variables.$blue;
     opacity: .8;
 }
 
 .breakfast .icon-badge {
-    background: var(--pink);
+    background: variables.$pink;
 }
 
 .breakfast .info-num {
-    color: var(--pink);
+    color: variables.$pink;
     opacity: .8;
 }
 
@@ -731,20 +674,17 @@ h1 {
         &k:hover .ticket {
             transform: none;
         }
+
+        .host-name {
+            font-size: 30px;
+        }
+
+        .msg {
+            margin-bottom: 40px;
+        }
+
     }
 
-
-
-
-
-
-    .ticket .host-name {
-        font-size: 30px;
-    }
-
-    .ticket p.msg {
-        margin-bottom: 40px;
-    }
 
     .hover-hint {
         display: none;

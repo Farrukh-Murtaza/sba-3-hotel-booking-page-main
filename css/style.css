@@ -1,32 +1,14 @@
-:root {
-  --cream: #f7f0e6;
-  --cream-2: #f2e9db;
-  --ink: #2b2420;
-  --ink-soft: #6b6259;
-  --rust: #b4552f;
-  --rust-deep: #8a3f22;
-  --rust-light: #e07a45;
-  --blue: #5b63d3;
-  --pink: #c04870;
-  --line: #e4d9c8;
-  --card: #fffdfa;
-}
-
 body {
-  background: var(--cream);
-  color: var(--ink);
+  background: #f7f0e6;
+  color: #2b2420;
   font-family: "Inter", sans-serif;
-}
-
-a {
-  text-decoration: none;
 }
 
 /* ---------- Shared nav content (used in both desktop sidebar & mobile offcanvas) ---------- */
 .sun {
   width: 21px;
   height: 21px;
-  color: var(--rust);
+  color: #b4552f;
   flex-shrink: 0;
 }
 
@@ -39,11 +21,11 @@ a {
 .name-1 {
   font-style: italic;
   font-weight: 500;
-  color: var(--rust);
+  color: #b4552f;
 }
 .name-2 {
   font-weight: 600;
-  color: var(--ink);
+  color: #2b2420;
 }
 
 .side-nav {
@@ -55,12 +37,10 @@ a {
   margin-bottom: 4px;
 }
 .side-nav .nav-link {
-  display: flex;
-  align-items: center;
   gap: 12px;
   padding: 10px 12px;
   border-radius: 10px;
-  color: var(--ink-soft);
+  color: #6b6259;
   font-size: 14.5px;
   font-weight: 500;
 }
@@ -70,27 +50,23 @@ a {
   flex-shrink: 0;
 }
 .side-nav .nav-link:hover {
-  background: var(--cream-2);
-  color: var(--ink);
+  background: #f2e9db;
+  color: #2b2420;
 }
 .side-nav .nav-link.active {
-  background: var(--card);
-  color: var(--ink);
+  background: #fffdfa;
+  color: #2b2420;
   box-shadow: 0 6px 14px -8px rgba(43, 36, 32, 0.25);
-  border: 1px solid var(--line);
+  border: 1px solid #e4d9c8;
 }
-
 .side-nav .nav-link .badge-count {
   margin-left: auto;
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: var(--rust);
+  background: #b4552f;
   color: #fff;
   font-size: 10.5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .weather-card {
@@ -133,11 +109,11 @@ a {
 
 .sidebar-footer {
   padding-top: 16px;
-  border-top: 1px dashed var(--line);
+  border-top: 1px dashed #e4d9c8;
   font-size: 10.5px;
   line-height: 1.6;
   letter-spacing: 0.04em;
-  color: var(--ink-soft);
+  color: #6b6259;
   text-transform: uppercase;
 }
 
@@ -145,8 +121,8 @@ a {
 #sidebarDesktop {
   width: 260px;
   min-height: 100vh;
-  background: var(--cream);
-  border-right: 1px solid var(--line);
+  background: #f7f0e6;
+  border-right: 1px solid #e4d9c8;
   padding: 28px 22px;
   position: sticky;
   top: 0;
@@ -154,7 +130,7 @@ a {
 #sidebarDesktop .brand {
   padding-bottom: 20px;
   margin-bottom: 20px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid #e4d9c8;
 }
 #sidebarDesktop .brand .sun {
   width: 36px;
@@ -167,37 +143,31 @@ a {
 
 /* ---------- Mobile topbar + offcanvas ---------- */
 .mobile-topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   padding: 16px 20px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid #e4d9c8;
 }
 
 .menu-btn {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--ink);
+  background: #fffdfa;
+  border: 1px solid #e4d9c8;
+  color: #2b2420;
 }
 
 #mobileSidebar {
   width: 270px;
-  background: var(--cream);
+  background: #f7f0e6;
   padding: 22px;
 }
 #mobileSidebar .brand {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid #e4d9c8;
 }
 #mobileSidebar .offcanvas-close {
   border: none;
   background: none;
-  color: var(--ink-soft);
+  color: #6b6259;
   font-size: 22px;
   line-height: 1;
 }
@@ -210,7 +180,7 @@ main {
 .eyebrow {
   font-size: 11px;
   letter-spacing: 0.14em;
-  color: var(--ink-soft);
+  color: #6b6259;
   text-transform: uppercase;
   margin-bottom: 8px;
 }
@@ -225,13 +195,13 @@ h1 .welcome {
 }
 h1 .welcome em {
   font-style: italic;
-  color: var(--rust);
+  color: #b4552f;
   font-weight: 500;
 }
 
 .btn-rust-outline {
-  border: 1.5px solid var(--ink);
-  color: var(--ink);
+  border: 1.5px solid #2b2420;
+  color: #2b2420;
   background: transparent;
   border-radius: 30px;
   padding: 10px 22px;
@@ -239,12 +209,12 @@ h1 .welcome em {
   font-weight: 600;
 }
 .btn-rust-outline:hover {
-  background: var(--card);
-  color: var(--ink);
+  background: #fffdfa;
+  color: #2b2420;
 }
 .btn-dark-pill {
-  background: var(--ink);
-  color: var(--cream);
+  background: #2b2420;
+  color: #f7f0e6;
   border: none;
   border-radius: 30px;
   padding: 10px 22px;
@@ -253,7 +223,7 @@ h1 .welcome em {
 }
 .btn-dark-pill:hover {
   background: #17130f;
-  color: var(--cream);
+  color: #f7f0e6;
 }
 
 /* Card stack: desktop fanned, mobile stacked */
@@ -271,7 +241,7 @@ h1 .welcome em {
   position: absolute;
   left: 0;
   top: 25px;
-  background: var(--card);
+  background: #fffdfa;
   border-radius: 20px;
   padding: 26px 26px 28px;
   box-shadow: 0 25px 45px -30px rgba(43, 36, 32, 0.5);
@@ -282,7 +252,7 @@ h1 .welcome em {
   position: absolute;
   right: 30px;
   top: 110px;
-  background: linear-gradient(155deg, var(--rust-light) 0%, var(--rust) 45%, var(--rust-deep) 100%);
+  background: linear-gradient(155deg, #e07a45 0%, #b4552f 45%, #8a3f22 100%);
   border-radius: 20px;
   padding: 26px 26px 30px;
   color: #fbe9db;
@@ -302,20 +272,20 @@ h1 .welcome em {
   font-size: 10.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: #6b6259;
 }
 .hover-hint svg {
   width: 9px;
   height: 9px;
   vertical-align: middle;
   margin: 0 6px 2px;
-  color: var(--rust);
+  color: #b4552f;
 }
 
 .num {
   text-align: right;
   font-size: 11px;
-  color: var(--ink-soft);
+  color: #6b6259;
   line-height: 1.4;
 }
 
@@ -325,17 +295,17 @@ h1 .welcome em {
   font-size: 21px;
   margin: 0 0 18px;
   padding: 10px 0px;
-  border-bottom: 1px dashed var(--line);
+  border-bottom: 1px dashed #e4d9c8;
 }
 
 .dates {
-  border-bottom: 1.5px dashed var(--line);
+  border-bottom: 1.5px dashed #e4d9c8;
 }
 .dates .lbl {
   font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: #6b6259;
   margin-bottom: 6px;
 }
 .dates .big {
@@ -347,12 +317,10 @@ h1 .welcome em {
 }
 .dates .sub {
   font-size: 12.5px;
-  color: var(--ink-soft);
+  color: #6b6259;
 }
 
 .line-item {
-  display: flex;
-  justify-content: space-between;
   font-size: 13.5px;
   padding: 6px 0;
 }
@@ -360,17 +328,17 @@ h1 .welcome em {
   margin-bottom: 14px;
 }
 .line-item .amt {
-  color: var(--ink-soft);
+  color: #6b6259;
 }
 
 .total-row {
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid #2b2420;
 }
 .total-row .lbl {
   font-size: 14px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: #6b6259;
 }
 .total-row .amt {
   font-family: "Fraunces", serif;
@@ -382,19 +350,7 @@ h1 .welcome em {
   font-size: 12px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-soft);
-}
-
-.barcode {
-  display: flex;
-  align-items: flex-end;
-  gap: 2px;
-  height: 30px;
-}
-.barcode span {
-  width: 2px;
-  background: var(--ink);
-  display: inline-block;
+  color: #6b6259;
 }
 
 .ticket-label {
@@ -402,9 +358,6 @@ h1 .welcome em {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.75);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   margin-bottom: 26px;
 }
 .ticket .host-note {
@@ -444,7 +397,7 @@ h1 .welcome em {
 
 /* Info cards */
 .info-card {
-  background: var(--card);
+  background: #fffdfa;
   border-radius: 18px;
   padding: 24px;
   height: 100%;
@@ -452,14 +405,9 @@ h1 .welcome em {
   border: 1px solid rgba(228, 217, 200, 0.6);
 }
 .info-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   margin-bottom: 18px;
 }
 .info-tag {
-  display: flex;
-  align-items: center;
   gap: 10px;
 }
 
@@ -467,9 +415,6 @@ h1 .welcome em {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   color: #fff;
   flex-shrink: 0;
 }
@@ -488,7 +433,7 @@ h1 .welcome em {
 .info-num {
   font-family: "Fraunces", serif;
   font-size: 22px;
-  color: var(--ink-soft);
+  color: #6b6259;
   opacity: 0.55;
 }
 .info-card h3 {
@@ -499,7 +444,7 @@ h1 .welcome em {
 }
 .info-card .meta {
   font-size: 12.5px;
-  color: var(--ink-soft);
+  color: #6b6259;
   margin-bottom: 10px;
 }
 .info-card p.desc {
@@ -509,25 +454,20 @@ h1 .welcome em {
   margin: 0;
 }
 
-.kv {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: var(--cream-2);
+.features {
+  background: #f2e9db;
   border-radius: 10px;
   padding: 11px 14px;
   margin-top: 10px;
   font-size: 13px;
 }
-
-.kv .k {
+.features-label {
   font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: #6b6259;
 }
-
-.kv .v {
+.features-value {
   font-weight: 600;
 }
 
@@ -536,7 +476,7 @@ h1 .welcome em {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   background: #ded3c1;
-  color: var(--ink);
+  color: #2b2420;
   border-radius: 20px;
   padding: 3px 8px;
   margin-left: 8px;
@@ -545,29 +485,29 @@ h1 .welcome em {
 }
 
 .arrival .icon-badge {
-  background: var(--rust);
+  background: #b4552f;
 }
 
 .arrival .info-num {
-  color: var(--rust);
+  color: #b4552f;
   opacity: 0.8;
 }
 
 .wifi .icon-badge {
-  background: var(--blue);
+  background: #5b63d3;
 }
 
 .wifi .info-num {
-  color: var(--blue);
+  color: #5b63d3;
   opacity: 0.8;
 }
 
 .breakfast .icon-badge {
-  background: var(--pink);
+  background: #c04870;
 }
 
 .breakfast .info-num {
-  color: var(--pink);
+  color: #c04870;
   opacity: 0.8;
 }
 
@@ -620,10 +560,10 @@ h1 .welcome em {
   .card-stack:hover .receipt, .card-stackk:hover .ticket {
     transform: none;
   }
-  .ticket .host-name {
+  .card-stack .host-name {
     font-size: 30px;
   }
-  .ticket p.msg {
+  .card-stack .msg {
     margin-bottom: 40px;
   }
   .hover-hint {
